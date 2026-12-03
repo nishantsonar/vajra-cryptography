@@ -1,0 +1,6 @@
+64 empty-message wrong-key mutations rejected
+544 empty-envelope bit mutations rejected
+6 Python round trips and generated local vectors
+16 nonce reuse pair regression tests passed
+v0.4 version marker rejected
+Actual v0.4 envelope rejected by v0.5
