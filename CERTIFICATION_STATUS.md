@@ -45,3 +45,18 @@ java -cp . VajraReviewTest
 ```
 
 The December 31 milestone is a versioned research delivery and a written release decision. These checks cover functional behavior for short synthetic inputs. Full-round and construction security, machine-level leakage, independent evaluation and validation eligibility remain open. The 256-bit classical and 128-bit quantum targets remain aspirational. Production release is blocked.
+
+## December 12 supplementary evidence
+
+[Review and exact reproduction commands](research/audits/V05_DEC12_REVIEW.md) · [Executed results](research/audits/v05-dec12-results.txt).
+
+| Gate | New evidence / status |
+|---|---|
+| Functional regression | Historical six frozen vectors reproduced; 15 additional Python/Java boundary vectors matched; targeted negative checks passed. Not exhaustive. |
+| Full-round permutation | 2050 inversions passed; 2048 differential samples and four integral samples recorded. Full cryptanalysis remains open. |
+| Algebraic analysis | Exact S-box coordinate degrees all 7; full-round algebraic analysis open. |
+| Chosen-key commitment | Structural 256-bit output collision ceiling: generic classical birthday work about 2^128, ideal quantum collision query scale about 2^85.33. Incompatible with 256/128-bit commitment targets; ordinary AEAD security distinct and unproven. No full-tag collision observed. |
+| Keyed sponge/SIV reduction and quantum | Open; targets aspirational. |
+| Machine leakage, performance, independent evaluation and validation | Open; no production release. |
+
+Historical source unchanged. Research-only no-go for production, regardless of December milestone.
