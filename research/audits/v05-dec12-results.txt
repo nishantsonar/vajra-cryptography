@@ -1,0 +1,18 @@
+Baseline 7b09de16b976d3862b30bbf774088bd885783f47
+Python 3.12.16; NumPy 2.3.5; OpenJDK 21.0.13.1
+Historical frozen TSV comparison: exit 0
+64 empty-message wrong-key mutations rejected
+544 empty-envelope bit mutations rejected
+6 Python round trips and generated local vectors
+16 nonce reuse pair regression tests passed
+v0.4 version marker rejected
+256 S-box and 65536 GF equivalence checks passed
+64 empty-message wrong-key mutations rejected
+6 cross-language vectors passed
+full-round inverse: 2050 states; differential pairs: 2048 min=462 max=572 mean=511.115723 sd=16.055227
+S-box ANF coordinate degrees: [7, 7, 7, 7, 7, 7, 7, 7]
+32-round integral nonzero XOR bytes: [128, 127, 128, 128]
+AEAD deterministic repeats and round trips: 15 each; wrong-AAD/truncation/extension rejections: 45; ciphertext mutation rejections: 12
+Java boundary vectors matched: 15; wrong-AAD rejections: 15
+Boundary vectors SHA-256: ae4ecf31adcd97e3f95615b15660a8071576b1ae892c34324d79bbf79abcfbf3
+Initial javac launcher: command not found, exit 127; JDK module compilation subsequent exit 0.
