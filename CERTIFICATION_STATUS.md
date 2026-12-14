@@ -60,3 +60,7 @@ The December 31 milestone is a versioned research delivery and a written release
 | Machine leakage, performance, independent evaluation and validation | Open; no production release. |
 
 Historical source unchanged. Research-only no-go for production, regardless of December milestone.
+
+## December 14 supplementary evidence
+
+[Stream framing and boomerang review](research/audits/V05_DEC14_STREAM_REVIEW.md): 96 cached/generic stream checks passed on reconstructed permutation; exact S-box BCT histogram recorded. No full AEAD regression or full-round boomerang bound established. All production gates remain blocked.
